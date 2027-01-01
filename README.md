@@ -23,7 +23,7 @@ My BIGGEST kins are Tavros Nitram (HS), Ticci Toby (CRP), Eridan Ampora (HS), Ra
 
 ^^
 
-DOUBLES OKAY! Eridan doubles iwc, but I still encourage interacting!!
+DOUBLES OKAY! Eridan and Toby doubles iwc, but I still encourage interacting!!
 
 
 I love you Iga, Mera, Lanie, Sprout, Kit, Snicket, Simon, Alex, Shortie and Jake <3
